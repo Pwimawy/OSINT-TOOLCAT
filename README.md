@@ -10,7 +10,7 @@ https://osint-toolcat.vercel.app/
 ### 🔍 Social Media Search
 | Tool | Description | Link |
 |------|-------------|------|
-| UserSearch | Find user profiles across platforms | https://usersearch.org |
+| UserSearch | Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid. | https://usersearch.com/ |
 | Sherlock | Username enumeration on social networks | https://github.com/sherlock-project/sherlock |
 
 ### 👤 Profile & Identity Analysis
